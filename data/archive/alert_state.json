@@ -1,0 +1,11 @@
+{
+ "warnings": [],
+ "ssw_risk": "medium",
+ "cold_winter_chance": "medium",
+ "cold_spell_chance": "medium",
+ "winter_kept": null,
+ "failed": [
+  "simonlee"
+ ],
+ "run": "20261212T0904Z"
+}

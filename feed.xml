@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Edinburgh Weather Desk</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/"/>
+  <link rel="self" href="https://wojciechsmigielskijr.github.io/edinburgh-weather/feed.xml"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/</id>
+  <updated>2026-12-26T09:03:00+00:00</updated>
+<entry>
+  <title>Heavy rain and brisk winds hit Edinburgh today before gales on Sunday to Monday and a cold New Year with frost, ice and hill snow.</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/#forecast"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/run/20261226T0903Z</id>
+  <updated>2026-12-26T09:03:00+00:00</updated>
+  <content type="html">&lt;p&gt;No Met Office warnings are in force for Edinburgh. At 08:50 UTC, Edinburgh Airport read 9 °C with light rain and a 22 km/h south-west wind. Pressure sat at 1005 hPa under broken cloud at 4400 ft.
+
+Heavy rain clears early this afternoon as colder air moves across Scotland. Strong to gale-force west winds follow on Sunday and Monday before another wet front crosses on Tuesday. Cold north-west air then brings sharp frost, ice risk and Pentland snow showers from Wednesday through New Year Day.
+
+In the stratosphere, today&amp;#x27;s vortex sits near normal at 37 to 38 m/s with 0% easterly members through 11 January. Both extended ensembles still plunge the vortex to 4 to 7 m/s in mid-to-late January with about 35 to 50% easterly members.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What changed:&lt;/b&gt; Observations (against 25 December analysis): Edinburgh Airport reached 13 °C on Christmas Day and dropped to 8 °C overnight. This matches yesterday&amp;#x27;s 13.0 and 8.0 °C call. Light rain started at 23:50 UTC and continued through 08:50 UTC today at 9 °C and 1005 hPa.
+
+Short range (26 to 29 December): today&amp;#x27;s rain totals rose further in ECMWF ENS (22.6 mm against 17.1 mm) and the blend (19.6 mm against 14.9 mm). The high trimmed from 10.5 °C to 9.5 °C after the cool 9 °C start. Sunday 27 December turned wetter in AIFS ENS (84% against 61%) and GEM ENS (62% against 52%), so rain chance rose from 65% to 70%. Monday 28 December turned drier (15% against 25%). Tuesday 29 December turned wetter in ICON EPS (85% against 38%), which lifts chance from 88% to 92%.
+
+New Year and medium range (30 December to 9 January): the cold snap held firm and grew wetter on 31 December (40% against 25%) and 1 January (42%), with ECMWF ENS lying snow up to 71% on 31 December (against 43% yesterday). GEFS eased its negative AO slightly (-0.76 sd on 5 January against -1.23 sd yesterday). ECMWF ENS, AIFS ENS, GEFS and GEM ENS all kept cold 3 to 4 January air.
+
+Extended range (mid-January to February): today&amp;#x27;s 26 December EC46 surface signal strengthened markedly. Peak Arctic sea-level pressure jumped from +0.41 sd (29% over +1) to +0.63 sd (41% on 8 February). The NAO low deepened from -0.66 sd (35% below -1) to -0.85 sd on 1 February (49% below -1 on 2 February, -12.3 hPa against model climate). On 25 December ECMWF maps, 11 to 18 January warmed to +1.3 °C on C01 (+1 to +3 °C on C05). Late January and early February kept a strong Greenland blocking high.
+
+Stratosphere: today&amp;#x27;s 10 hPa wind held near normal at 37.2 to 38.2 m/s with 0% easterly through 11 January. Past day 15, the 25 December ECMWF 46-day chart dropped lower to 4 to 5 m/s in early February. This compares against 6 to 7 m/s yesterday, with about 40 to 50% easterly. By 9 to 11 January, 100 hPa polar-cap height jumped higher in machine-learning AIFS ENS (+0.95 sd, 51% ever at +1 sd against 35% yesterday). ECMWF ENS reached 18% against 8%, and GEPS reached 33% against 29%.&lt;/p&gt;&lt;p&gt;&lt;b&gt;SSW risk:&lt;/b&gt; medium. The 10 November sudden stratospheric warming ended in the stratosphere, and no stratospheric link drives Edinburgh weather through early January. Only 6 to 18% of GEFS and ECMWF ENS members reach +1 sd at 100 hPa through 9 to 10 January. However, machine-learning AIFS ENS (51%) and Canadian GEPS (33%) climb late, so early downward signals appear by 9 to 11 January. In ECMWF ENS, the 500 hPa polar cap drops to -1.13 sd on 27 December and peaks at +0.57 sd on 31 December. It ends at +0.39 sd on 9 January (12% at +1 sd, half of members never reach +1 sd). Instead, an intact 37 to 38 m/s vortex supports mild Atlantic storms through 29 December. Tropospheric ridges drive the cold New Year snap on their own.
+
+A strong 7 to 11 January heat-flux surge (32 to 36 K m/s at 45 to 75°N on severe-weather.eu) occurs. It drives a sharp mid-January vortex drop in both extended ensembles. ECMWF 46-day drops to 4 to 5 m/s and GEFS 35-day drops to 6 to 7 m/s, each with about 35 to 50% easterly members. Since 1979, a second major sudden stratospheric warming started within 60 days in 2 of 31 cases (0 of 4 after an early event before 31 December) and within 90 days in 3 of 31 cases. Only about two thirds of major events reach the troposphere.
+
+Surface cold in Edinburgh starts when the tropospheric polar cap turns positive in the ensembles, not on a fixed lag. Today&amp;#x27;s 26 December EC46 run strengthens the surface signal sharply. Arctic sea-level pressure turns positive in week 18 January (+0.06 sd) and climbs to +0.47 sd in week 1 February. It peaks at +0.63 sd and 41% over +1 sd on 8 February. NAO drops from -0.10 sd (week 11 January) to -0.65 sd in week 1 February. The low is -0.85 sd on 1 February, 49% below -1 sd on 2 February, -12.3 hPa against model climate. That raises the risk of blocked, colder easterly or northerly spells from mid-January into February. Coastal snow still needs deep cold aloft over warm North Sea waters (+0.4 to +2.0 °C against 1981 to 2010 on C55).&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Mild air near 13.0 °C holds through Christmas Day before heavy Boxing Day rain, strong gales and a cold New Year hit Edinburgh.</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/#forecast"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/run/20261225T0903Z</id>
+  <updated>2026-12-25T09:03:00+00:00</updated>
+  <content type="html">&lt;p&gt;No Met Office warnings are in force for Edinburgh. At 08:50 UTC, Edinburgh Airport read 8 °C with light rain, drizzle and a 4 km/h variable wind. Pressure sat at 1013 hPa under broken cloud at 1500 ft. Mild south-west air lifts highs near 13.0 °C today.
+
+Heavy rain sweeps across Scotland on Boxing Day and pulls much colder air south. Strong to gale-force west winds follow from Sunday to Tuesday before sharp frost, ice and Pentland snow showers arrive for New Year. In the stratosphere, both extended ensembles still show a steep January vortex drop near 6 to 7 m/s.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What changed:&lt;/b&gt; Observations (vs 24 December analysis): Edinburgh Airport reached 14 °C on 24 December as forecast. It then dropped to 8 °C with light rain and drizzle at 08:50 UTC on Christmas Day (vs 11 °C yesterday).
+
+Short range (25 to 29 December): Christmas Day eased slightly to 13.0 °C high and 8.0 °C low after the cool 8 °C start. Yesterday it was 13.5 and 8.5 °C. Boxing Day rain reached 100% across all seven ensembles and grew wetter in ECMWF ENS (17.1 mm vs 12.5 mm) and the blend (14.9 mm vs 11.8 mm). Sunday 27 December turned much wetter (ECMWF ENS and GEFS jumped to 100% from 76 to 77%, so rain chance rose from 38% to 65%). Monday 28 December turned drier (25% vs 35%).
+
+New Year and medium range (30 December to 8 January): the cold snap held firm and sharpened in ECMWF ENS. On 31 December frost jumped from 67% to 88%, and lying snow peaked at 67% on 2 January (vs 53% on 1 January). Machine-learning AIFS ENS turned much colder and snowier on 30 December to 6 January. Highs sit at 4.1 to 4.2 °C on 3 to 6 January (vs 6.7 to 7.3 °C yesterday) with snow up to 57% on 30 December.
+
+Extended range (mid-to-late January): the 25 December EC46 surface signal eased slightly from yesterday&amp;#x27;s run. Peak Arctic pressure slipped from +0.48 sd (35% over +1) to +0.41 sd (29% on 7 February). The NAO low eased from -0.87 sd (47% below -1) to -0.66 sd (35% on 4 February). All 24 December ECMWF weekly maps and regimes still lock in a strong Greenland blocking high and negative NAO from mid-January into February.
+
+Stratosphere: the 10 hPa wind at 60°N dropped right on schedule from 45 to 47 m/s yesterday to 38 m/s today (now normal on severe-weather.eu). Both 24 December extended ensembles still plunge to 6 to 7 m/s in late January with about 35 to 48% easterly members. By 8 to 10 January, 100 hPa polar-cap height rose sharply in machine-learning AIFS ENS (+0.83 sd, 35% at +1 sd vs 18% yesterday) and Canadian GEPS (+0.70 sd, 29% vs 5% yesterday), while ECMWF ENS (8%) and GEFS (0%) stayed uncoupled.&lt;/p&gt;&lt;p&gt;&lt;b&gt;SSW risk:&lt;/b&gt; medium. The 10 November sudden stratospheric warming ended in the stratosphere, and no stratospheric link reaches Edinburgh over the next two weeks. Only 0 to 8% of ECMWF ENS and GEFS members reach +1 sd at 100 hPa through 10 January. However, machine-learning AIFS ENS (35%) and Canadian GEPS (29%) begin to rise late. In ECMWF ENS, the 500 hPa polar cap drops to -1.19 sd on 27 December and rises to +0.43 sd on 8 January (20% at +1 sd). Half of members never reach +1 sd.
+
+Instead, an intact 38 m/s vortex supports mild Atlantic storms through 28 December, while tropospheric ridges drive the cold New Year snap on their own.
+
+A strong 8 to 10 January heat-flux surge (34 to 37 K m/s at 45 to 75°N on severe-weather.eu) follows. It drives a sharp mid-January vortex drop in both extended ensembles. ECMWF 46-day drops to 6 to 7 m/s and GEFS 35-day drops to 6 m/s, each with about 35 to 48% easterly members. Since 1979, a second major sudden stratospheric warming started within 60 days in 2 of 31 cases (0 of 4 after an early event). Only about two thirds of major events reach the surface.
+
+Surface cold in Edinburgh starts when the tropospheric polar cap turns positive in the ensembles, not on a fixed lag. Today&amp;#x27;s 25 December EC46 run turns Arctic sea-level pressure positive from week 18 January (+0.08 sd) to +0.41 sd (29% over +1 sd) on 7 February. It drops NAO negative from week 11 January (-0.28 sd) to -0.66 sd (35% below -1 sd) on 4 February. That raises the risk of blocked, colder easterly or northerly spells from mid-January into February. Coastal snow still needs deep cold aloft over warm North Sea waters (+0.8 to +2.0 °C against 1981 to 2010 on C55).&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Very mild air near 14.0 °C lasts through Christmas Day before heavy Boxing Day rain, strong gales and a cold New Year snap hit Edinburgh.</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/#forecast"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/run/20261224T0903Z</id>
+  <updated>2026-12-24T09:03:00+00:00</updated>
+  <content type="html">&lt;p&gt;No Met Office warnings are in force for Edinburgh. At 08:50 UTC, Edinburgh Airport read 11 °C under scattered cloud at 1009 hPa with a 6 km/h west wind. Mild south-westerly air holds highs near 13.5 to 14.0 °C today and on Christmas Day.
+
+Heavy rain crosses Scotland on Boxing Day and pulls much colder air south. Strong to gale-force winds follow on Sunday to Tuesday before sharp frost, ice risk and Pentland snow showers arrive for New Year. In the stratosphere, both extended ensembles now show a steep mid-to-late January vortex drop toward 6 to 7 m/s.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What changed:&lt;/b&gt; Observations (vs 14 December analysis): Edinburgh Airport reads 11 °C at 08:50 UTC today (vs 12 °C on 14 December) after a very mild, dry mid-December. December through 18 December ran +2.5 °C above normal with 48% of normal rain and zero storm days.
+
+Christmas week (24 to 29 December): on 14 December, ECMWF ENS cooled Christmas week to 5.0 to 6.0 °C with 27% Christmas Day frost. Machine-learning AIFS ENS warned of a mild surge. The mild AIFS ENS solution won. Christmas Eve and Christmas Day now reach 13.5 to 14.0 °C with 0% frost. Heavy Boxing Day rain and 65 to 87 km/h gales follow on 27 to 29 December.
+
+New Year (29 December to 4 January): guidance shifted sharply colder. On 14 December, the 13 December ECMWF meteogram held 28 December to 4 January milder at +1.1 °C. Today&amp;#x27;s 23 December meteogram drops that week to -1.3 °C, with 850 hPa means falling to -4.9 to -6.3 °C on 31 December and ECMWF regimes jumping to 52 to 62% NAO- on 31 December to 3 January.
+
+Extended range (mid-to-late January): the Greenland blocking high and negative NAO signal grew much stronger. Today&amp;#x27;s 24 December EC46 lifts peak Arctic pressure from +0.27 sd (27% over +1 on 14 December) to +0.48 sd (35% over +1). It deepens the NAO low from -0.49 sd (35% below -1) to -0.87 sd (47% below -1) by 29 January to 1 February. A blocking high and NAO- now dominate C02 from 12 January onward.
+
+Stratosphere: the mid-December vortex peaked near 51 m/s as forecast and sits at 45 to 47 m/s today. The January collapse moved slightly earlier and deeper. ECMWF 46-day (23 December vs 13 December) now drops to 6 m/s (vs 8 m/s) from 28 January onward with 12 m/s already by 15 January. GEFS 35-day drops to 6 to 7 m/s on 24 to 27 January (about 35 to 45% easterly in both). A stronger 6 to 8 January heat-flux surge (47 to 58 K m/s at 60°N) now drives that drop.&lt;/p&gt;&lt;p&gt;&lt;b&gt;SSW risk:&lt;/b&gt; medium. The 10 November sudden stratospheric warming ended in the stratosphere, and no stratospheric link reaches Edinburgh over the next two weeks. Only 0 to 5% of physics ensemble members reach +1 sd at 100 hPa through 9 January (18% in machine-learning AIFS ENS on 7 January). In ECMWF ENS, the 500 hPa polar cap drops to -1.32 sd on 27 December. It reaches only +0.16 sd on 7 January (8% at +1 sd). Half of members never reach +1 sd.
+
+Instead, a strong 45 to 47 m/s vortex powers mild Atlantic westerlies through 28 December. Tropospheric blocking brings the cold New Year snap on its own.
+
+A strong 6 to 8 January heat-flux surge (34 to 36 K m/s at 45 to 75°N on severe-weather.eu, 47 to 58 K m/s at 60°N in GFS and ECMWF HRES) then drives a major mid-January vortex drop in both extended ensembles. ECMWF 46-day drops to 6 m/s and GEFS 35-day drops to 6 to 7 m/s, each with about 35 to 45% easterly members. Since 1979, a second major sudden stratospheric warming started within 60 days in 2 of 31 cases (0 of 4 after an early event). Only about two thirds of major events reach the surface.
+
+Surface cold in Edinburgh starts when the tropospheric polar cap turns positive in the ensembles, not on a fixed lag. Today&amp;#x27;s 24 December EC46 run turns Arctic sea-level pressure positive from week 11 January (+0.10 sd). It rises to +0.48 sd and 35% over +1 sd by 31 January to 1 February. It drops NAO negative from week 11 January (-0.36 sd) to -0.87 sd (47% below -1 sd) by 29 January to 1 February. That raises the risk of blocked, colder easterly or northerly spells from mid-January into February. Coastal snow still needs deep cold aloft over warm North Sea waters (+0.8 to +2.0 °C against 1981 to 2010 on C55).&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Very mild Atlantic air peaks near 13.5 °C today before windy fronts hit Scotland and extended models deepen a January vortex drop.</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/#forecast"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/run/20261214T0904Z</id>
+  <updated>2026-12-14T09:04:00+00:00</updated>
+  <content type="html">&lt;p&gt;No Met Office warnings are in force for Edinburgh. At 08:50 UTC, Edinburgh Airport read 12 °C under broken cloud at 1007 hPa with a 20 km/h south-west wind. Very mild air peaks near 13.5 °C today before rain arrives late on Tuesday.
+
+Windy Atlantic fronts sweep across Scotland from Wednesday to Saturday with a gale risk on Thursday and Friday. Colder maritime air arrives on Sunday 20 December with frost and Pentland snow showers, while Christmas week stays changeable. In the stratosphere, both ECMWF 46-day and GEFS 35-day now plunge to 7 to 8 m/s in January.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What changed:&lt;/b&gt; Observations: Edinburgh Airport rose to 12 °C by 08:50 UTC today after overnight light rain at 01:20 and 02:50 UTC (9 to 10 °C).
+
+Short range: Monday 14 December rose slightly to 13.5 °C (low 9.0 °C, rain 80% vs 75%). Tuesday 15 December turned wetter (78% vs 66%, high 11.0 °C vs 11.5 °C). Wednesday 16 December eased to 68% rain (vs 80%) and 9.0 °C (vs 9.5 °C). Thursday 17 December turned drier in UKMO ENS (22%) and GEM ENS (19%), so rain dropped from 68% to 58% (medium, high steady at 8.5 °C). ICON spiked gusts to 78 km/h. Friday 18 December rose to 8.5 °C (rain 72% vs 82%). Saturday 19 December turned much wetter across all seven ensembles (84% vs 70%, ECMWF ENS lying snow 41% vs 24%).
+
+Medium range: Christmas week (22 to 27 December) cooled back in ECMWF ENS. Highs dropped from 6.7 to 7.4 °C yesterday to 5.0 to 6.0 °C today. ECMWF ENS frost jumped to 18 to 27% (vs 8 to 18%) and lying snow rose to 18 to 27% (vs 10 to 20%). Upwind Scandinavian cold also reloaded stronger after 23 December (Oslo -6.8 °C, Helsinki -7.6 °C vs -4.8 to -5.4 °C yesterday). Ensemble EPO eased near neutral in ECMWF ENS (+0.16 to +0.27 vs +0.65 yesterday). AIFS ENS warmed sharply on 24 to 25 December (+2.6 °C at 850 hPa).
+
+Extended range: ECMWF extended charts updated to 13 December, and EC46 updated to 14 December. The meteogram warmed 21 to 28 December (+0.8 °C vs +0.2 °C) and 28 December to 4 January (+1.1 °C vs +0.7 °C). 11 to 18 January eased to +0.6 °C (vs +0.9 °C). Regimes (C02) made a blocking high the top regime indicator on 14 to 16 January and 19 to 26 January (peak 38%), earlier than yesterday. EC46 improved after day 15: Arctic pressure rose from -0.26 sd to -0.13 sd (peak +0.27 sd on 24 January). NAO turned negative a week earlier in week 4 January (-0.11 sd vs 0.00 sd).
+
+Stratosphere: 15-day 10 hPa ensemble means dropped further in ECMWF ENS (31.6 m/s on 28 December vs 33.7 m/s) and GEPS (29.5 m/s on 30 December vs 33.0 m/s). Both remain 0% easterly. Past day 15, both extended ensembles plunged much deeper in January. The 13 December ECMWF 46-day mean fell to 8 m/s by 25 to 27 January (vs 10 to 11 m/s yesterday, about 35 to 45% easterly). The 13 December GEFS 35-day mean plunged to 7 to 8 m/s on 16 to 18 January (vs 16 m/s yesterday, about 10 to 12 of 31 easterly) with polar-cap temperature hitting -44 °C.&lt;/p&gt;&lt;p&gt;&lt;b&gt;SSW risk:&lt;/b&gt; medium. The 10 November sudden stratospheric warming ended in the stratosphere, and no stratospheric link reaches the troposphere over the next two weeks. Only 0 to 6% of members reach +1 sd at 100 hPa through 30 December. ECMWF ENS keeps the 500 hPa polar cap mostly negative (-1.22 sd on 15 December, -0.27 sd on 28 December), and half of members never reach +1 sd.
+
+Instead, a strong polar vortex of 50.5 to 51.9 m/s on 18 December powers the Atlantic jet. It favours mild, wet, windy south-westerlies in Edinburgh on 14 to 19 December and keeps late December changeable.
+
+A strong late-December wave pulse (32 to 34 K m/s at 45 to 75°N on severe-weather.eu) now drives a steep January vortex collapse. Both major extended ensembles show this. The 13 December ECMWF 46-day mean plunges to 8 m/s by 25 to 27 January (about 35 to 45% easterly). The 13 December GEFS 35-day mean plunges to 7 to 8 m/s on 16 to 18 January (about 10 to 12 of 31 easterly). Since 1979, a second major SSW started within 60 days in 2 of 31 cases (0 of 4 after an early SSW). Only about two thirds of major SSWs reach the troposphere.
+
+Surface cold in Edinburgh starts when the tropospheric polar cap turns positive in the ensembles, not on a fixed lag. Today&amp;#x27;s 14 December EC46 run turns NAO negative from week 4 January (-0.11 sd to -0.45 sd, peak 35 to 37% below -1 sd). It turns Arctic sea-level pressure positive from week 18 January (+0.09 sd to +0.27 sd, 27 to 29% over +1 sd). That raises the chance of blocked, colder easterly or northerly spells in the second half of January. Coastal snow still needs cold air aloft over a +0.89 °C North Sea.&lt;/p&gt;</content>
+</entry>
+<entry>
+  <title>Very mild Atlantic rain arrives on Monday before windy fronts cross Scotland this week and a sharp January vortex drop builds.</title>
+  <link href="https://wojciechsmigielskijr.github.io/edinburgh-weather/#forecast"/>
+  <id>https://wojciechsmigielskijr.github.io/edinburgh-weather/run/20261213T0904Z</id>
+  <updated>2026-12-13T09:04:00+00:00</updated>
+  <content type="html">&lt;p&gt;No Met Office warnings are in force for Edinburgh. At 08:50 UTC, Edinburgh Airport read 7 °C under few clouds at 1010 hPa with a 20 km/h south-west wind. Today stays breezy and mostly dry near 10 °C before very mild rain pushes highs to 13 °C on Monday.
+
+Wet, windy Atlantic fronts sweep across Scotland from Tuesday through Saturday with a gale risk on Friday. Colder air returns briefly on Sunday 20 December with frost and Pentland snow showers, while Christmas week stays changeable and milder than yesterday. In the stratosphere, both ECMWF extended range and GEFS 35-day now forecast a deeper January vortex drop.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What changed:&lt;/b&gt; Observations: Saturday 12 December warmed to 11 °C at Edinburgh Airport with afternoon light rain. It then stayed mild at 7 to 8 °C overnight (7 °C at 08:50 UTC today).
+
+Short range:
+- Sunday 13 December turned drier in five ensembles (0 to 8% rain above 1 mm vs 22 to 39% yesterday). This cut my rain call from 35% to 15%, while my low rose from 5.5 °C to 6.5 °C after the mild night.
+- Monday 14 December held at 13.0 °C, while my low rose from 7.5 °C to 8.5 °C. Rain eased from 82% to 75% as UKMO ENS dropped to 0%.
+- Tuesday 15 December turned wetter in six ensembles (53 to 81% vs 39 to 67%). Thus my rain call rose from 50% to 66% (high steady at 11.5 °C).
+- Wednesday 16 December turned wetter in ECMWF ENS (90%, 10.4 mm vs 80%, 5.4 mm). Thus my rain call rose from 72% to 80% (high steady at 9.5 °C).
+- Thursday 17 December warmed from 7.0 °C to 8.5 °C and turned wetter (68% vs 55%) as ECMWF ENS jumped to 82% (7.3 mm).
+- Friday 18 December cooled slightly from 8.5 °C to 8.0 °C with rain steady at 82% and gusts lower in GFS (59 vs 88 km/h).
+
+Medium range:
+- Christmas week (22 to 26 December) warmed further in ECMWF ENS: highs jumped from 5.3 to 6.1 °C to 6.7 to 7.4 °C. Frost fell from 20 to 33% to 8 to 18% and lying snow dropped from 10 to 27% to 10 to 20%.
+- Ensemble EPO stayed clearly positive through 27 December (+0.29 to +0.88 vs +0.26 to +0.51 yesterday). GEFS AO bottomed slightly less negative at -1.57 sd (vs -1.85 sd).
+
+Extended range:
+- ECMWF extended charts updated from 11 December to 12 December. The Christmas week (21 to 28 December) meteogram median warmed from -0.3 °C to +0.2 °C. All weeks from 21 December to 25 January now sit at +0.2 to +0.9 °C.
+- Regimes (C02) kept NAO+ ahead through 11 January (vs 31 December yesterday). They pushed the main blocking high and NAO- shift into 8 to 21 January.
+- EC46 (13 December, C21) delayed the Arctic sea-level pressure and NAO flip by one to two weeks. After day 15, Arctic pressure fell from +0.08 sd to -0.26 sd and turns positive only in week 18 January. NAO rose from -0.38 sd to -0.12 sd (low -0.58 sd on 26 January vs -0.68 sd on 13 January yesterday).
+
+Stratosphere:
+- Late-run 15-day 10 hPa ensemble means dropped further (still 0% easterly). ECMWF ENS fell to 33.7 m/s on 27 December (vs 36.2 m/s, lowest member 12.4 vs 23.8 m/s). GEFS fell to 34.0 m/s on 29 December (vs 39.1 m/s) and GEPS fell to 33.0 m/s (vs 37.1 m/s).
+- Late-December 100 hPa heat flux strengthened on severe-weather.eu (45 to 75°N, C150): ECMWF ENS peaked near 35 K m/s (vs 32 K m/s) and GEFS near 33 K m/s (vs 29 K m/s).
+- Past day 15, both extended ensembles dropped much deeper in January. The 12 December ECMWF 46-day mean fell to 10 to 11 m/s on 25 to 26 January (vs 13 to 14 m/s). The 10th percentile sits at -10 to -12 m/s (vs +3 m/s), with about 30 to 40% easterly. The 12 December GEFS 35-day mean plunged to 16 m/s on 16 January (vs 26 to 27 m/s yesterday, about 6 to 8 of 31 easterly).&lt;/p&gt;&lt;p&gt;&lt;b&gt;SSW risk:&lt;/b&gt; medium. The 10 November sudden stratospheric warming ended in the stratosphere, and no stratospheric link reaches the troposphere over the next two weeks. Only 0 to 10% of members reach +1 sd at 100 hPa through 29 December. ECMWF ENS keeps the 500 hPa polar cap strongly negative (-1.18 to -0.65 sd, only 4% ever at +1 sd).
+
+Instead, a strong polar vortex of 50.2 to 52.6 m/s on 18 December powers the Atlantic jet. It favours mild, wet and windy south-westerlies in Edinburgh from 14 to 19 December and keeps late December changeable.
+
+A large late-December wave pulse (30 to 35 K m/s at 45 to 75°N) sits above the 90th percentile. It drives a steep January vortex drop in both major extended ensembles. The 12 December ECMWF 46-day mean falls to 10 to 11 m/s by 25 to 26 January (about 30 to 40% easterly). GEFS 35-day falls to 16 m/s on 16 January (about 20 to 25% easterly). Since 1979, a second major SSW started within 60 days in 2 of 31 cases (0 of 4 after an early SSW). Only about two thirds of major SSWs reach the troposphere.
+
+Surface cold in Edinburgh starts when the tropospheric polar cap turns positive in the ensembles, not on a fixed lag. Today&amp;#x27;s 13 December EC46 run delays that turn until mid-to-late January. NAO drops to -0.25 to -0.58 sd from 11 to 26 January (up to 37% below -1 sd). Arctic sea-level pressure turns positive in week 18 January (+0.03 sd, peak +0.21 sd and 24% over +1 sd on 26 January). That raises the chance of blocked, colder easterly or northerly spells in the second half of January. Coastal snow still needs cold air aloft over a +0.89 °C North Sea.&lt;/p&gt;</content>
+</entry>
+</feed>
